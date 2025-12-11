@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>minecraft-Respeto</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#57b86b;
+      --text:#f9f9f9;
+      --overlay: rgba(0,0,0,0.4);
+    }
+    html,body{height:100%;margin:0;font-family: 'Arial', sans-serif;background:#000;color:var(--text);}
+    *{box-sizing:border-box}
+    .pixelate{image-rendering:pixelated; image-rendering:-moz-crisp-edges;}
+
+    header{
+      position:fixed;left:0;right:0;top:0;height:90px;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;z-index:40;background:linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.2));backdrop-filter:blur(2px);
+    }
+    .logo{font-family:'Press Start 2P', monospace;font-size:26px;letter-spacing:2px;color:var(--text);text-shadow:0 2px 0 #000, 0 6px 12px rgba(0,0,0,0.6);display:flex;align-items:center;gap:12px}
+    .logo .mini-block{width:36px;height:36px;border-radius:4px;background:linear-gradient(180deg,#c9a36a,#8a5b2f);box-shadow:inset 0 -4px 0 rgba(0,0,0,0.25);}
+    nav a{color:var(--text);text-decoration:none;font-size:12px;padding:8px 12px;border-radius:6px}
+    nav a:hover{background:rgba(255,255,255,0.04)}
+
+    main{padding-top:110px}
+    section.layer{
+      min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;background-size:cover;background-position:center;scroll-snap-align:start;border-top:4px solid rgba(0,0,0,0.2);
+    }
+    .layer::after{content:'';position:absolute;inset:0;background:var(--overlay);} 
+    .content{position:relative;max-width:980px;padding:48px;background:linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.15));border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,0.6);backdrop-filter:blur(2px)}
+    h1.layer-title{font-family:'Press Start 2P', monospace;font-size:28px;margin:0 0 12px}
+    p.lead{font-size:16px;line-height:1.6;margin:0}
+
+    /* Backgrounds updated */
+    #tierra{background-image:url('https://wallpapers.com/images/hd/minecraft-grass-b3ruyee6ffjnguj2.jpg');}
+    #piedra{background-image:url('https://i.ytimg.com/vi/Nb7C6dn-eD4/maxresdefault.jpg');}
+    #minerales{background-image:url('https://vvrl.cc/api/image/j1d8ez/view');}
+    #bedrock{background-image:url('https://preview.redd.it/9ra517ybxow21.png?width=1080&crop=smart&auto=webp&s=4ec8f066b94d1b25add4254a59e054ee4eaffe0f');}
+
+    .box-list{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    .card{background:rgba(255,255,255,0.04);padding:12px;border-radius:8px}
+    .muted{opacity:0.85;font-size:13px}
+
+    footer{padding:18px;text-align:center;color:#cfcfcf;font-size:12px}
+
+    @media (max-width:720px){
+      .content{padding:22px}
+      header{height:76px}
+      .logo{font-size:14px}
+      h1.layer-title{font-size:16px}
+      p.lead{font-size:14px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo"><div class="mini-block pixelate"></div>minecraft-Respeto</div>RESPETOCRAFT</div>
+    <nav>
+      <a href="#tierra">Tierra</a>
+      <a href="#piedra">Piedra</a>
+      <a href="#minerales">Minerales</a>
+      <a href="#bedrock">Bedrock</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tierra" class="layer">
+      <div class="content">
+        <h1 class="layer-title">Tierra</h1>
+        <p class="lead">La <strong>tierra</strong> representa el inicio de los conflictos: pequeñas faltas de respeto como burlas, ignorar a un compañero o comentarios que parecen inofensivos pero afectan la convivencia. Aquí comienzan los problemas si no se corrigen a tiempo.</p>
+        <div class="box-list">
+          <div class="card"><div class="muted">Ejemplo</div><div>Ignorar a alguien en clase o hacer bromas constantes.</div></div>
+          <div class="card"><div class="muted">Consejo</div><div>Fomentar comunicación abierta y detectar microagresiones a tiempo.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="piedra" class="layer">
+      <div class="content">
+        <h1 class="layer-title">Piedra</h1>
+        <p class="lead">La <strong>piedra</strong> simboliza que la falta de respeto ya es constante: exclusión, rumores y actitudes frías que hacen más difícil reparar la relación. Si no se actúa, los conflictos empiezan a endurecerse.</p>
+        <div class="box-list">
+          <div class="card"><div class="muted">Ejemplo</div><div>Rumores que dañan la reputación, excluir a alguien de actividades.</div></div>
+          <div class="card"><div class="muted">Consejo</div><div>Intervención docente, mediación entre compañeros y reglas claras en el aula.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="minerales" class="layer">
+      <div class="content">
+        <h1 class="layer-title">Minerales</h1>
+        <p class="lead">Los <strong>minerales</strong> representan situaciones más graves: humillaciones, insultos directos, intimidación o acoso visible. Aquí el daño emocional es fuerte y requiere intervención inmediata.</p>
+        <div class="box-list">
+          <div class="card"><div class="muted">Ejemplo</div><div>Publicar humillaciones en redes, amenazas verbales repetidas.</div></div>
+          <div class="card"><div class="muted">Consejo</div><div>Reportes formales, acompañamiento psicológico y sanciones proporcionales.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="bedrock" class="layer">
+      <div class="content">
+        <h1 class="layer-title">Bedrock</h1>
+        <p class="lead">La <strong>bedrock</strong> es la base que sostiene todo: los valores, normas y límites que la institución y los estudiantes construyen para asegurar una convivencia sana. Si esta base es sólida, evita que los conflictos avancen a capas más profundas.</p>
+        <div class="box-list">
+          <div class="card"><div class="muted">Ejemplo</div><div>Falta de políticas preventivas o tolerancia institucional ante el abuso.</div></div>
+          <div class="card"><div class="muted">Consejo</div><div>Crear cultura de respeto desde la dirección, formación docente y participación estudiantil.</div></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    
+  </footer>
+</body>
+</html>
